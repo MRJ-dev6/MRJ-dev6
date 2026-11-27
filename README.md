@@ -1,76 +1,281 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Penguin.png" height="30px" width="30px"> I'm Mohamed Alaa</h1>
 <div align="center">
-  <!-- Animated Typing Text -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=01B5F0&center=true&vCenter=true&width=700&height=50&lines=Flutter+%26+Mobile+Developer;Clean+Architecture+%26+Bloc%2FCubit;Custom+Widgets+%26+RenderObjects;Arch+Linux+%26+VS+Code" alt="Typing Effect" />
+
+<a href="https://github.com/MRJ-dev6">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:05080F,50:10264D,100:1F6FEB&text=MOHAMED%20ALAA&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=FLUTTER%20%7C%20CLEAN%20ARCHITECTURE%20%7C%20BLOC&descSize=16&descAlignY=60&animation=fadeIn" width="100%" />
+</a>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Flutter+%26+Mobile+Developer;Clean+Architecture+%26+Bloc+Specialist;Building+Linux+%26+Mobile+Apps+With+Flutter;Based+in+Cairo%2C+Egypt" alt="Typing Animation" />
+
+<br/><br/>
+
+<a href="https://x.com/MR_J_Mo">
+<img src="https://img.shields.io/badge/X-111827?style=for-the-badge&logo=x&logoColor=FFFFFF" />
+</a>
+<a href="https://t.me/ll_cdz">
+<img src="https://img.shields.io/badge/TELEGRAM-111827?style=for-the-badge&logo=telegram&logoColor=26A5E4" />
+</a>
+<a href="https://instagram.com/ll_cdz">
+<img src="https://img.shields.io/badge/INSTAGRAM-111827?style=for-the-badge&logo=instagram&logoColor=E4405F" />
+</a>
+<a href="https://github.com/MRJ-dev6">
+<img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=FFFFFF" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=MRJ-dev6&label=PROFILE%20VISITORS&color=1F6FEB&style=for-the-badge" />
+
 </div>
 
 ---
 
-<img src="https://i.pinimg.com/originals/ad/fc/cd/adfccd6a72515359c1c283f912b67616.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 📱 **Mobile Developer** specialized in building cross-platform applications using **Flutter & Dart**.
-- 🏛️ Deeply focused on **Clean Architecture**, **Bloc/Cubit** State Management, and SOLID principles.
-- 🎨 Passionate about crafting high-performance **Custom UI Widgets & RenderObjects**.
-- 🐧 Proud **Arch Linux** power user, coding on VS Code.
-
-## 🧠 My Focus Areas
-- ⚡ **Flutter & Dart Ecosystem**
-- 🏗️ Scalable Architecture & Code Organization
-- 🎨 Advanced UI Animations & Custom Rendering
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://github.com/MRJ-dev6">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=MRJ-dev6&cache_seconds=7200&layout=compact&theme=dark&border_radius=10" alt="MRJ-dev6's GitHub Stats" />
-  </a>
-  <img src="https://streak-stats.demolab.com/?user=MRJ-dev6&theme=dark&hide_border=true&cache_seconds=86400" alt="MRJ-dev6's GitHub Streak" width="49%" />
-</p>
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=MRJ-dev6&theme=dark&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Mohamed Alaa's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=MRJ-dev6&bg_color=0d1117&color=01B5F0&line=01B5F0&point=ffffff&area=true&hide_border=true" alt="MRJ-dev6's Activity Graph" />
-</p>
-
-## 🛠️ Languages & Tools
-
 <div align="center">
 
-| Domain | Technologies & Tools |
-| :--- | :--- |
-| **Mobile & Programming Languages** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) |
-| **Database** | ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![Hive](https://img.shields.io/badge/Hive-FFC107?style=for-the-badge&logo=hive&logoColor=black) |
-| **Tools & Environment** | ![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) |
+## ◈ NAVIGATION
+
+<a href="#-about-me">ABOUT</a> ·
+<a href="#-expertise">EXPERTISE</a> ·
+<a href="#-technology-stack">TECH STACK</a> ·
+<a href="#-featured-projects">PROJECTS</a> ·
+<a href="#-github-analytics">ANALYTICS</a> ·
+<a href="#-contribution-activity">ACTIVITY</a> ·
+<a href="#-lets-connect">CONTACT</a>
 
 </div>
-<div align="center">
-  <img src="https://stats.pphat.top/languages?username=MRJ-dev6" alt="Top language" />
-</div>
+
+---
+
+## ◈ ABOUT ME
+
+I'm **Mohamed Alaa**, a Flutter and mobile developer from Cairo, Egypt, focused on **clean architecture and Bloc state management**.
+
+I build cross-platform apps (mobile and Linux desktop) with a strict separation between UI, state and data, so the code stays readable, testable and easy to grow.
+
+- **Mobile:** Flutter and Dart applications.
+- **Architecture:** Clean Architecture, MVVM, feature-first structure.
+- **State management:** Bloc and Cubit.
+- **Desktop:** Flutter on Linux.
+
+<details>
+<summary><b>MORE ABOUT HOW I WORK ↗</b></summary>
+
 <br/>
 
-## 🔗 Connect with Me
-<p align="center">
-  <a href="https://www.linkedin.com/in/mohamed-alaa-mr-j/">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" />
-  </a>&nbsp;
-  <a href="https://x.com/MR_J_Mo">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Twitter.svg" alt="Twitter" width="40" />
-  </a>&nbsp;
-  <a href="mailto:za0065620@gmail.com">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Gmail.svg" alt="Gmail" width="40" />
-  </a>
-</p>
+I care about:
 
-## 💬 Quote
-> *"Code is like humor. When you have to explain it, it’s bad."*
+- Clean and maintainable architecture.
+- A clear folder structure: `core/` for shared code and `features/` where each feature owns its `view` and `bloc`.
+- Smooth UI and consistent performance.
+- Tests and static analysis that stay clean.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
-</picture>
+**My goal: build apps that are clean inside and fast outside.**
+
+</details>
+
+---
+
+## ◈ EXPERTISE
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top">
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Bottom Line" width="100%" />
+
+### MOBILE
+
+<img src="https://img.shields.io/badge/FLUTTER-1F6FEB?style=flat-square" />
+
+</div>
+
+- Flutter and Dart
+- Cross-platform apps
+- Linux desktop apps
+- Responsive UI
+- Animations
+- Localization (Arabic and English)
+
+</td>
+
+<td width="33%" valign="top">
+
+<div align="center">
+
+### ARCHITECTURE
+
+<img src="https://img.shields.io/badge/CLEAN%20ARCHITECTURE-1F6FEB?style=flat-square" />
+
+</div>
+
+- Clean Architecture
+- MVVM
+- Bloc and Cubit
+- Feature-first structure
+- Separation of concerns
+- Unit testing
+
+</td>
+
+<td width="33%" valign="top">
+
+<div align="center">
+
+### TOOLS
+
+<img src="https://img.shields.io/badge/WORKFLOW-1F6FEB?style=flat-square" />
+
+</div>
+
+- Git and GitHub
+- Linux
+- Dart analyzer and lints
+- VS Code
+
+</td>
+</tr>
+</table>
+
+---
+
+## ◈ TECHNOLOGY STACK
+
+<div align="center">
+
+### MOBILE & PROGRAMMING
+
+<img src="https://skillicons.dev/icons?i=flutter,dart" />
+
+<br/><br/>
+
+### TOOLS
+
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode" />
+
+</div>
+
+<details>
+<summary><b>EXPLORE TECHNOLOGY CATEGORIES</b></summary>
+
+| Category | Technologies |
+|:---|:---|
+| Mobile | Flutter, Dart |
+| State management | Bloc, Cubit |
+| Architecture | Clean Architecture, MVVM |
+| Tools | Git, GitHub, Linux, VS Code |
+
+</details>
+
+---
+
+## ◈ FEATURED PROJECTS
+
+<div align="center">
+
+<a href="https://github.com/MRJ-dev6?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-1F6FEB?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+### 01 / VIBE
+
+**MUSIC PLAYER FOR LINUX & MOBILE**
+
+A music player I work on as Lead Developer for Linux and Flutter, with a library, playlists, insights, a Theme Studio and many visualizer styles, built with Flutter on a core and features structure.
+
+**CORE FOCUS**
+
+- Clean Architecture with Bloc
+- Smooth, animated UI
+- Linux desktop support
+- Arabic and English UI
+
+**TECHNOLOGIES**
+
+`Flutter` `Dart` `Bloc` `Linux`
+
+---
+
+### 02 / START LEARNING CLEAN ARCHITECTURE
+
+A Flutter Clean Architecture learning journey, step by step.
+
+[VIEW REPOSITORY →](https://github.com/MRJ-dev6/Start-Learning-Clean-Achitecture)
+
+---
+
+## ◈ GITHUB ANALYTICS
+
+<div align="center">
+
+<a href="https://github.com/MRJ-dev6">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=MRJ-dev6&show_icons=true&hide=commits&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&text_color=C9D1D9&cache_seconds=86400" alt="GitHub Statistics" />
+
+</a>
+
+<a href="https://github.com/MRJ-dev6">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MRJ-dev6&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=8&cache_seconds=86400" alt="Most Used Languages" />
+
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/MRJ-dev6">
+
+<img width="75%" src="https://streak-stats.demolab.com?user=MRJ-dev6&theme=github-dark-blue&hide_border=true&background=0D1117&ring=1F6FEB&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Contribution Streak" />
+
+</a>
+
+</div>
+
+---
+
+## ◈ CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<a href="https://github.com/MRJ-dev6">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MRJ-dev6&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=FFFFFF&area=true&hide_border=true&radius=8" width="100%" alt="Contribution Activity Graph" />
+
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/MRJ-dev6?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20CONTRIBUTIONS-1F6FEB?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+## ◈ LET'S CONNECT
+
+<div align="center">
+
+### HAVE AN IDEA? LET'S BUILD IT.
+
+<br/>
+
+<a href="https://x.com/MR_J_Mo">
+<img src="https://img.shields.io/badge/X-GET%20IN%20TOUCH-1F6FEB?style=for-the-badge&logo=x&logoColor=white" />
+</a>
+
+<a href="https://github.com/MRJ-dev6">
+<img src="https://img.shields.io/badge/GITHUB-FOLLOW%20MY%20WORK-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<sub>CLEAN INSIDE · FAST OUTSIDE</sub>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,50:10264D,100:05080F&height=120&section=footer" width="100%" />
+
 </div>
