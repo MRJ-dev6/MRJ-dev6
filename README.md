@@ -238,14 +238,6 @@ A Flutter Clean Architecture learning journey, step by step.
 
 <div align="center">
 
-<a href="https://github.com/MRJ-dev6">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MRJ-dev6&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=FFFFFF&area=true&hide_border=true&radius=8" width="100%" alt="Contribution Activity Graph" />
-
-</a>
-
-<br/><br/>
-
 <a href="https://github.com/MRJ-dev6?tab=repositories">
 <img src="https://img.shields.io/badge/EXPLORE%20MY%20CONTRIBUTIONS-1F6FEB?style=for-the-badge&logo=github&logoColor=white" />
 </a>
