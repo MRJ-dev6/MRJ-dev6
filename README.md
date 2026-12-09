@@ -1,273 +1,174 @@
-<div align="center">
+# Hi, I'm Mohamed 👋
 
-<a href="https://github.com/MRJ-dev6">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:05080F,50:10264D,100:1F6FEB&text=MOHAMED%20ALAA&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=FLUTTER%20%7C%20CLEAN%20ARCHITECTURE%20%7C%20BLOC&descSize=16&descAlignY=60&animation=fadeIn" width="100%" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1200&color=58A6FF&center=true&vCenter=true&width=560&lines=Flutter+developer+in+Cairo;Clean+architecture%2C+Bloc%2C+feature-first;Linux+desktop+and+mobile;13+packages+on+pub.dev" alt="Flutter developer in Cairo. Clean architecture, Bloc, feature-first. Linux desktop and mobile. 13 packages on pub.dev." />
 
-<br/>
+[![Profile views](https://komarev.com/ghpvc/?username=MRJ-dev6&label=profile+views&color=1F6FEB&style=flat)](https://github.com/MRJ-dev6)
+[![Website](https://img.shields.io/badge/website-mr--j.work.gd-1F6FEB?style=flat&logo=googlechrome&logoColor=white)](https://mr-j.work.gd/)
+[![X](https://img.shields.io/badge/X-MR__J__Mo-111827?style=flat&logo=x&logoColor=white)](https://x.com/MR_J_Mo)
+[![Telegram](https://img.shields.io/badge/Telegram-ll__cdz-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/ll_cdz)
+[![Instagram](https://img.shields.io/badge/Instagram-ll__cdz-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/ll_cdz)
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Flutter+%26+Mobile+Developer;Clean+Architecture+%26+Bloc+Specialist;Building+Linux+%26+Mobile+Apps+With+Flutter;Based+in+Cairo%2C+Egypt" alt="Typing Animation" />
+I'm a Flutter developer in Cairo. I build mobile apps and Linux desktop apps in Flutter, keep the layers strict, and publish the parts that were hard to write as packages on pub.dev.
 
-<br/><br/>
+```dart
+class FlutterDeveloper {
+  const FlutterDeveloper({
+    this.name = 'Mohamed Alaa',
+    this.location = 'Cairo, Egypt',
+    this.languages = const ['Arabic', 'English'],
+  });
 
-<a href="https://x.com/MR_J_Mo">
-<img src="https://img.shields.io/badge/X-111827?style=for-the-badge&logo=x&logoColor=FFFFFF" />
-</a>
-<a href="https://t.me/ll_cdz">
-<img src="https://img.shields.io/badge/TELEGRAM-111827?style=for-the-badge&logo=telegram&logoColor=26A5E4" />
-</a>
-<a href="https://instagram.com/ll_cdz">
-<img src="https://img.shields.io/badge/INSTAGRAM-111827?style=for-the-badge&logo=instagram&logoColor=E4405F" />
-</a>
-<a href="https://github.com/MRJ-dev6">
-<img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=FFFFFF" />
-</a>
+  final String name;
+  final String location;
+  final List<String> languages;
 
-<br/><br/>
+  static const stack = <String>['Flutter', 'Dart', 'Bloc & Cubit', 'Clean Architecture'];
+  static const targets = <String>['mobile', 'Linux desktop'];
+  static const published = 13; // packages on pub.dev, MIT
 
-<img src="https://komarev.com/ghpvc/?username=MRJ-dev6&label=PROFILE%20VISITORS&color=1F6FEB&style=for-the-badge" />
+  /// Every feature in its own folder, state in a Cubit, and a check
+  /// that fails when someone breaks the layers.
+  static const rule = 'Build the player. Then publish the pieces that were hard.';
 
-</div>
+  void sayHi() => print(
+        'Thanks for stopping by. If you want to talk Flutter, or ask about any '
+        'of the packages, Telegram is the fastest way to reach me.',
+      );
+}
 
----
+void main() => const FlutterDeveloper().sayHi();
+```
 
-<div align="center">
+## 🔧 Technologies & Tools
 
-## ◈ NAVIGATION
+**Mobile & desktop**
 
-<a href="#-about-me">ABOUT</a> ·
-<a href="#-expertise">EXPERTISE</a> ·
-<a href="#-technology-stack">TECH STACK</a> ·
-<a href="#-featured-projects">PROJECTS</a> ·
-<a href="#-github-analytics">ANALYTICS</a> ·
-<a href="#-contribution-activity">ACTIVITY</a> ·
-<a href="#-lets-connect">CONTACT</a>
+![Flutter](https://img.shields.io/badge/Framework-Flutter-informational?style=flat&logo=flutter&logoColor=white&color=1F6FEB)
+![Dart](https://img.shields.io/badge/Code-Dart-informational?style=flat&logo=dart&logoColor=white&color=1F6FEB)
+![Linux](https://img.shields.io/badge/OS-Linux_Desktop-informational?style=flat&logo=linux&logoColor=white&color=1F6FEB)
+![pub.dev](https://img.shields.io/badge/Registry-pub.dev-informational?style=flat&logo=dart&logoColor=white&color=1F6FEB)
 
-</div>
+**Architecture & state**
 
----
+![Clean Architecture](https://img.shields.io/badge/Architecture-Clean_Architecture-informational?style=flat&logo=diagramsdotnet&logoColor=white&color=1F6FEB)
+![Bloc & Cubit](https://img.shields.io/badge/State-Bloc_%26_Cubit-informational?style=flat&logo=bloc&logoColor=white&color=1F6FEB)
 
-## ◈ ABOUT ME
+**Backend & storage**
 
-I'm **Mohamed Alaa**, a Flutter and mobile developer from Cairo, Egypt, focused on **clean architecture and Bloc state management**.
+![Supabase](https://img.shields.io/badge/Backend-Supabase-informational?style=flat&logo=supabase&logoColor=white&color=1F6FEB)
+![Firebase](https://img.shields.io/badge/Backend-Firebase-informational?style=flat&logo=firebase&logoColor=white&color=1F6FEB)
+![Hive](https://img.shields.io/badge/Storage-Hive-informational?style=flat&logo=hive&logoColor=white&color=1F6FEB)
+![SQLite](https://img.shields.io/badge/Storage-SQLite-informational?style=flat&logo=sqlite&logoColor=white&color=1F6FEB)
 
-I build cross-platform apps (mobile and Linux desktop) with a strict separation between UI, state and data, so the code stays readable, testable and easy to grow.
+**Also work in**
 
-- **Mobile:** Flutter and Dart applications.
-- **Architecture:** Clean Architecture, MVVM, feature-first structure.
-- **State management:** Bloc and Cubit.
-- **Desktop:** Flutter on Linux.
+![Python](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=python&logoColor=white&color=1F6FEB)
+![C++](https://img.shields.io/badge/Code-C++-informational?style=flat&logo=cplusplus&logoColor=white&color=1F6FEB)
 
-<details>
-<summary><b>MORE ABOUT HOW I WORK ↗</b></summary>
+**Tools**
 
-<br/>
+![Git](https://img.shields.io/badge/Tools-Git-informational?style=flat&logo=git&logoColor=white&color=1F6FEB)
+![VS Code](https://img.shields.io/badge/Tools-VS_Code-informational?style=flat&logo=visualstudiocode&logoColor=white&color=1F6FEB)
 
-I care about:
+## 🌙 آية اليوم · Ayah of the day
 
-- Clean and maintainable architecture.
-- A clear folder structure: `core/` for shared code and `features/` where each feature owns its `view` and `bloc`.
-- Smooth UI and consistent performance.
-- Tests and static analysis that stay clean.
+<!-- AYAH:START -->
+> ﴿بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ﴾
+>
+> **سُورَةُ ٱلْفَاتِحَةِ، الآية ١**
+>
+> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/1.mp3) · [اقرأها في المصحف](https://quran.com/1/1)
 
-**My goal: build apps that are clean inside and fast outside.**
+In the name of Allah, the Entirely Merciful, the Especially Merciful.
 
-</details>
+<sub>Saheeh International · Al-Faatiha 1:1 · updated 2026-12-09</sub>
+<!-- AYAH:END -->
 
----
+## 🗂️ Highlight Projects
 
-## ◈ EXPERTISE
+### VIBE
 
+**A music player for Linux and mobile.** Not released yet.
 
+It reads your own files, learns how they sound, and keeps the library work out of the way while the music plays. Library and playlists, lyrics, insights worked out from the audio itself (tempo, key, energy, mood), a smart queue that picks the next tracks by how they sound, smart playlists, a theme studio, several visualizer styles, MPRIS controls, and an interface in Arabic and English.
 
-<table width="100%">
+Kayan is the assistant built into the player. Ask in Egyptian Arabic or English and it plays, queues, finds similar tracks and searches the library. It runs on your machine.
 
-<tr>
+The hard parts of that player became six of the packages below.
 
-<td width="33%" valign="top">
+`Flutter` `Dart` `Bloc` `Clean Architecture` `Linux`
 
+### MADYAN
 
+**An Arabic-first Quran and worship app for the desktop.**
 
-<div align="center">
+Quran reading and search, tafsir and translation, a Hijri calendar, prayer times with the adhan, a daily wird to keep track of, and an in-app notification centre, with Supabase behind it and Arabic as the first language rather than a translation.
 
+Its Arabic text handling, Quran structure, search scoring, calendar and notifications became the seven packages below.
 
+`Flutter` `Dart` `Bloc` `Supabase` `Arabic UI`
 
-### MOBILE
+### madyan_packages and vibe_packages
 
+Two repos that hold the packages pulled out of those two apps. Thirteen in total, each one standalone with its own README, tests and example, all MIT.
 
+- [MRJ-dev6/madyan_packages](https://github.com/MRJ-dev6/madyan_packages) (7 packages)
+- [MRJ-dev6/vibe_packages](https://github.com/MRJ-dev6/vibe_packages) (6 packages)
 
-<img src="https://img.shields.io/badge/FLUTTER-1F6FEB?style=flat-square" />
+### Start-Learning-Clean-Achitecture
 
+[MRJ-dev6/Start-Learning-Clean-Achitecture](https://github.com/MRJ-dev6/Start-Learning-Clean-Achitecture)
 
+My clean architecture learning journey in Flutter, one commit per step: the three layers, resource managers, an MVVM onboarding screen, Dio and Retrofit with code generation, a failure and error handler, repository and use case layers, and app preferences.
 
-</div>
+### portfolio
 
+[MRJ-dev6/portfolio](https://github.com/MRJ-dev6/portfolio) · [live site](https://mr-j.work.gd/)
 
+The site above, hand written: plain HTML, CSS and a little JavaScript. No framework, no build step.
 
-Flutter and Dart
-Cross-platform apps
-Linux desktop apps
-Responsive UI
-Animations
-Localization (Arabic and English)
+## 📦 Published packages
 
+**MADYAN** (Arabic text, Quran and worship)
 
-</td>
+| Package | Version | What it does |
+| --- | --- | --- |
+| [madyan_quran_structure](https://pub.dev/packages/madyan_quran_structure) | ![v](https://img.shields.io/pub/v/madyan_quran_structure?color=1F6FEB) | The 114 surahs, the 30 juz, hizb quarters, the 604 pages of the Madinah mushaf, and absolute ayah numbers. |
+| [madyan_quran_search](https://pub.dev/packages/madyan_quran_search) | ![v](https://img.shields.io/pub/v/madyan_quran_search?color=1F6FEB) | Arabic-aware search scoring: word and phrase relevance after diacritic folding, snippet offsets, and forgiving surah-name matching. |
+| [madyan_arabic_normalize](https://pub.dev/packages/madyan_arabic_normalize) | ![v](https://img.shields.io/pub/v/madyan_arabic_normalize?color=1F6FEB) | A comparison key for Arabic text: strips tashkeel and Quranic marks, folds letter variants, and maps a match back to the untouched original for highlighting. |
+| [madyan_qf_client](https://pub.dev/packages/madyan_qf_client) | ![v](https://img.shields.io/pub/v/madyan_qf_client?color=1F6FEB) | Quran Foundation tafsir and translation lookups, with proxy-then-direct routing and a 24-hour cache. |
+| [madyan_hijri_calendar](https://pub.dev/packages/madyan_hijri_calendar) | ![v](https://img.shields.io/pub/v/madyan_hijri_calendar?color=1F6FEB) | Umm al-Qura Hijri dates from a Gregorian date, Arabic month names, and the day grid of a Hijri month. |
+| [madyan_notifications](https://pub.dev/packages/madyan_notifications) | ![v](https://img.shields.io/pub/v/madyan_notifications?color=1F6FEB) | An in-app notification centre: unread badge, read state, a list screen, and a Supabase REST source. |
+| [madyan_status_banner](https://pub.dev/packages/madyan_status_banner) | ![v](https://img.shields.io/pub/v/madyan_status_banner?color=1F6FEB) | A banner that stays up for a few seconds, folds into a corner chip, and reopens on tap. |
 
+**VIBE** (audio and Linux desktop)
 
+| Package | Version | What it does |
+| --- | --- | --- |
+| [vibe_analysis](https://pub.dev/packages/vibe_analysis) | ![v](https://img.shields.io/pub/v/vibe_analysis?color=1F6FEB) | Audio analysis in pure Dart: tempo in BPM, musical key, energy, timbre and a rough mood, from raw PCM samples. No native code. |
+| [vibe_ipc](https://pub.dev/packages/vibe_ipc) | ![v](https://img.shields.io/pub/v/vibe_ipc?color=1F6FEB) | Single-instance local IPC over a Unix domain socket, with validated actions, retry-safe ids and start-if-closed. |
+| [vibe_limiter](https://pub.dev/packages/vibe_limiter) | ![v](https://img.shields.io/pub/v/vibe_limiter?color=1F6FEB) | A weighted LRU cache, a bounded priority job queue, and a governor that decides how many background workers may run now. |
+| [vibe_large_file_downloader](https://pub.dev/packages/vibe_large_file_downloader) | ![v](https://img.shields.io/pub/v/vibe_large_file_downloader?color=1F6FEB) | Downloads large files in chunks with resume, progress and cancel, and checks size and checksum before the file is put in place. |
+| [vibe_chat_markdown](https://pub.dev/packages/vibe_chat_markdown) | ![v](https://img.shields.io/pub/v/vibe_chat_markdown?color=1F6FEB) | A safe Markdown reader for chat and AI replies that returns plain data blocks, plus text direction helpers for Arabic mixed with English. |
+| [vibe_desktop_shortcut](https://pub.dev/packages/vibe_desktop_shortcut) | ![v](https://img.shields.io/pub/v/vibe_desktop_shortcut?color=1F6FEB) | Registers a system-wide shortcut on KDE Plasma, GNOME and Hyprland, with a conflict check and read-back. |
 
-<td width="33%" valign="top">
+## 📊 GitHub stats
 
+<p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MRJ-dev6&theme=github_dark" alt="Profile details: commits, repositories and contributions" />
+</p>
 
+<p align="center">
+  <img width="100%" src="https://streak-stats.demolab.com?user=MRJ-dev6&theme=github-dark-blue&hide_border=true&background=0D1117&ring=1F6FEB&fire=58A6FF&currStreakLabel=58A6FF" alt="Total contributions, current streak and longest streak" />
+</p>
 
-<div align="center">
-### TOOLS
+## 🤝 Find me
 
-<img src="https://img.shields.io/badge/WORKFLOW-1F6FEB?style=flat-square" />
+- Site: [mr-j.work.gd](https://mr-j.work.gd/)
+- X: [@MR_J_Mo](https://x.com/MR_J_Mo)
+- Telegram: [ll_cdz](https://t.me/ll_cdz)
+- Instagram: [ll_cdz](https://instagram.com/ll_cdz)
 
-</div>
+Open to Flutter work and to questions about any of the packages. Telegram is fastest.
 
-- Git and GitHub
-- Linux
-- Dart analyzer and lints
-- VS Code
-
-</td>
-</tr>
-</table>
-
----
-
-## ◈ TECHNOLOGY STACK
-
-<div align="center">
-
-### MOBILE & PROGRAMMING
-
-<img src="https://skillicons.dev/icons?i=flutter,dart" />
-
-<br/><br/>
-
-
-### TOOLS
-
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode" />
-
-</div>
-
-<details>
-<summary><b>EXPLORE TECHNOLOGY CATEGORIES</b></summary>
-
-| Category | Technologies |
-|:---|:---|
-| Mobile | Flutter, Dart |
-| State management | Bloc, Cubit |
-| Architecture | Clean Architecture, MVVM |
-| Tools | Git, GitHub, Linux, VS Code |
-
-</details>
-
----
-
-## ◈ FEATURED PROJECTS
-
-<div align="center">
-
-<a href="https://github.com/MRJ-dev6?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-1F6FEB?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
-### 01 / VIBE
-
-**MUSIC PLAYER FOR LINUX & MOBILE**
-
-A music player I work on as Lead Developer for Linux and Flutter, with a library, playlists, insights, a Theme Studio and many visualizer styles, built with Flutter on a core and features structure.
-
-**CORE FOCUS**
-
-- Clean Architecture with Bloc
-- Smooth, animated UI
-- Linux desktop support
-- Arabic and English UI
-
-**TECHNOLOGIES**
-
-`Flutter` `Dart` `Bloc` `Linux`
-
----
-
-### 02 / START LEARNING CLEAN ARCHITECTURE
-
-A Flutter Clean Architecture learning journey, step by step.
-
-[VIEW REPOSITORY →](https://github.com/MRJ-dev6/Start-Learning-Clean-Achitecture)
-
----
-
-## ◈ GITHUB ANALYTICS
-
-<div align="center">
-
-<a href="https://github.com/MRJ-dev6">
-
-![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MRJ-dev6&theme=tokyonight)
-
-</a>
-
-<a href="https://github.com/MRJ-dev6">
-
-![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MRJ-dev6&theme=tokyonight)
-
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/MRJ-dev6">
-
-<img width="75%" src="https://streak-stats.demolab.com?user=MRJ-dev6&theme=github-dark-blue&hide_border=true&background=0D1117&ring=1F6FEB&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Contribution Streak" />
-
-</a>
-
-</div>
-
----
-
-## ◈ CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<a href="https://github.com/MRJ-dev6?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20CONTRIBUTIONS-1F6FEB?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
----
-
-## ◈ LET'S CONNECT
-
-<div align="center">
-
-### HAVE AN IDEA? LET'S BUILD IT.
-
-<br/>
-
-<a href="https://x.com/MR_J_Mo">
-<img src="https://img.shields.io/badge/X-GET%20IN%20TOUCH-1F6FEB?style=for-the-badge&logo=x&logoColor=white" />
-</a>
-
-<a href="https://github.com/MRJ-dev6">
-<img src="https://img.shields.io/badge/GITHUB-FOLLOW%20MY%20WORK-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<sub>CLEAN INSIDE · FAST OUTSIDE</sub>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,50:10264D,100:05080F&height=120&section=footer" width="100%" />
-
-</div>
+<sub>Build the player. Then publish the pieces that were hard.</sub>

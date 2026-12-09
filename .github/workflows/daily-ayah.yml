@@ -1,0 +1,53 @@
+name: Daily ayah
+
+# Rewrites the ayah block in README.md once a day, then commits it.
+# Nothing else in the README is touched: the script only replaces the text
+# between <!-- AYAH:START --> and <!-- AYAH:END -->.
+
+on:
+  schedule:
+    # 03:05 UTC, which is 05:05 in Cairo in winter and 06:05 in summer, since
+    # Egypt moves to daylight saving time. GitHub can start a scheduled run a
+    # few minutes late when it is busy.
+    - cron: '5 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-ayah
+  cancel-in-progress: false
+
+jobs:
+  ayah:
+    name: Update the ayah
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      # The script writes the date it ran and picks the ayah from the local
+      # day, so the runner has to know which day it is in Cairo.
+      TZ: Africa/Cairo
+    steps:
+      - name: Check out the repo
+        uses: actions/checkout@v4
+
+      - name: Set up Dart
+        uses: dart-lang/setup-dart@v1
+        with:
+          sdk: stable
+
+      - name: Write today's ayah into README.md
+        run: dart tool/daily_ayah.dart
+
+      - name: Commit the new ayah
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "README.md already has today's ayah, nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: daily ayah $(date +%F)"
+          git push
