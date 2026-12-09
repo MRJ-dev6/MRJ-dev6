@@ -212,13 +212,13 @@ A Flutter Clean Architecture learning journey, step by step.
 
 <a href="https://github.com/MRJ-dev6">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=MRJ-dev6&show_icons=true&hide=commits&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&text_color=C9D1D9&cache_seconds=86400" alt="GitHub Statistics" />
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MRJ-dev6&theme=tokyonight)
 
 </a>
 
 <a href="https://github.com/MRJ-dev6">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MRJ-dev6&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=8&cache_seconds=86400" alt="Most Used Languages" />
+![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MRJ-dev6&theme=tokyonight)
 
 </a>
 
