@@ -148,6 +148,7 @@ Localization (Arabic and English)
 
 <br/><br/>
 
+
 ### TOOLS
 
 <img src="https://skillicons.dev/icons?i=git,github,linux,vscode" />
