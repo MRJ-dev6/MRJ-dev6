@@ -78,79 +78,49 @@ I care about:
 
 ## ◈ EXPERTISE
 
-<div align="center">
+
 
 <table width="100%">
+
 <tr>
+
 <td width="33%" valign="top">
 
+
+
 <div align="center">
+
+
 
 ### MOBILE
 
-<img src="https://img.shields.io/badge/FLUTTER-1F6FEB?style=flat-square" />
 
-</div>
-
-- Flutter and Dart
-- Cross-platform apps
-- Linux desktop apps
-- Responsive UI
-- Animations
-- Localization (Arabic and English)
-
-</td>
-
-<td width="33%" valign="top">
-
-<div align="center">
-
-</div>
-
-</td>
-</tr>
-</table>
-
-</div>
-
-### MOBILE
 
 <img src="https://img.shields.io/badge/FLUTTER-1F6FEB?style=flat-square" />
 
-</div>
 
-- Flutter and Dart
-- Cross-platform apps
-- Linux desktop apps
-- Responsive UI
-- Animations
-- Localization (Arabic and English)
-
-</td>
-
-<td width="33%" valign="top">
-
-<div align="center">
-
-### ARCHITECTURE
-
-<img src="https://img.shields.io/badge/CLEAN%20ARCHITECTURE-1F6FEB?style=flat-square" />
 
 </div>
 
-- Clean Architecture
-- MVVM
-- Bloc and Cubit
-- Feature-first structure
-- Separation of concerns
-- Unit testing
+
+
+Flutter and Dart
+Cross-platform apps
+Linux desktop apps
+Responsive UI
+Animations
+Localization (Arabic and English)
+
 
 </td>
 
+
+
 <td width="33%" valign="top">
 
-<div align="center">
 
+
+<div align="center">
 ### TOOLS
 
 <img src="https://img.shields.io/badge/WORKFLOW-1F6FEB?style=flat-square" />
