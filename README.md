@@ -73,15 +73,15 @@ void main() => const FlutterDeveloper().sayHi();
 ## 🌙 آية اليوم · Ayah of the day
 
 <!-- AYAH:START -->
-> ﴿بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ﴾
+> ﴿ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ﴾
 >
-> **سُورَةُ ٱلْفَاتِحَةِ، الآية ١**
+> **سُورَةُ ٱلْفَاتِحَةِ، الآية ٢**
 >
-> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/1.mp3) · [اقرأها في المصحف](https://quran.com/1/1)
+> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/2.mp3) · [اقرأها في المصحف](https://quran.com/1/2)
 
-In the name of Allah, the Entirely Merciful, the Especially Merciful.
+[All] praise is [due] to Allah, Lord of the worlds -
 
-<sub>Saheeh International · Al-Faatiha 1:1 · updated 2026-12-09</sub>
+<sub>Saheeh International · Al-Faatiha 1:2 · updated 2026-12-10</sub>
 <!-- AYAH:END -->
 
 ## 🗂️ Highlight Projects
