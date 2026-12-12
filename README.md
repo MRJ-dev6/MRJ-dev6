@@ -73,15 +73,15 @@ void main() => const FlutterDeveloper().sayHi();
 ## 🌙 آية اليوم · Ayah of the day
 
 <!-- AYAH:START -->
-> ﴿ٱلرَّحْمَٰنِ ٱلرَّحِيمِ﴾
+> ﴿مَٰلِكِ يَوْمِ ٱلدِّينِ﴾
 >
-> **سُورَةُ ٱلْفَاتِحَةِ، الآية ٣**
+> **سُورَةُ ٱلْفَاتِحَةِ، الآية ٤**
 >
-> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/3.mp3) · [اقرأها في المصحف](https://quran.com/1/3)
+> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/4.mp3) · [اقرأها في المصحف](https://quran.com/1/4)
 
-The Entirely Merciful, the Especially Merciful,
+Sovereign of the Day of Recompense.
 
-<sub>Saheeh International · Al-Faatiha 1:3 · updated 2026-12-11</sub>
+<sub>Saheeh International · Al-Faatiha 1:4 · updated 2026-12-12</sub>
 <!-- AYAH:END -->
 
 ## 🗂️ Highlight Projects
