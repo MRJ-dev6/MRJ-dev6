@@ -73,15 +73,15 @@ void main() => const FlutterDeveloper().sayHi();
 ## 🌙 آية اليوم · Ayah of the day
 
 <!-- AYAH:START -->
-> ﴿مَٰلِكِ يَوْمِ ٱلدِّينِ﴾
+> ﴿إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ﴾
 >
-> **سُورَةُ ٱلْفَاتِحَةِ، الآية ٤**
+> **سُورَةُ ٱلْفَاتِحَةِ، الآية ٥**
 >
-> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/4.mp3) · [اقرأها في المصحف](https://quran.com/1/4)
+> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/5.mp3) · [اقرأها في المصحف](https://quran.com/1/5)
 
-Sovereign of the Day of Recompense.
+It is You we worship and You we ask for help.
 
-<sub>Saheeh International · Al-Faatiha 1:4 · updated 2026-12-12</sub>
+<sub>Saheeh International · Al-Faatiha 1:5 · updated 2026-12-13</sub>
 <!-- AYAH:END -->
 
 ## 🗂️ Highlight Projects
