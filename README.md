@@ -73,15 +73,15 @@ void main() => const FlutterDeveloper().sayHi();
 ## 🌙 آية اليوم · Ayah of the day
 
 <!-- AYAH:START -->
-> ﴿إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ﴾
+> ﴿ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ﴾
 >
-> **سُورَةُ ٱلْفَاتِحَةِ، الآية ٥**
+> **سُورَةُ ٱلْفَاتِحَةِ، الآية ٦**
 >
-> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/5.mp3) · [اقرأها في المصحف](https://quran.com/1/5)
+> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/6.mp3) · [اقرأها في المصحف](https://quran.com/1/6)
 
-It is You we worship and You we ask for help.
+Guide us to the straight path -
 
-<sub>Saheeh International · Al-Faatiha 1:5 · updated 2026-12-13</sub>
+<sub>Saheeh International · Al-Faatiha 1:6 · updated 2026-12-14</sub>
 <!-- AYAH:END -->
 
 ## 🗂️ Highlight Projects
