@@ -73,15 +73,15 @@ void main() => const FlutterDeveloper().sayHi();
 ## 🌙 آية اليوم · Ayah of the day
 
 <!-- AYAH:START -->
-> ﴿ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ﴾
+> ﴿بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ الٓمٓ﴾
 >
-> **سُورَةُ ٱلْفَاتِحَةِ، الآية ٦**
+> **سُورَةُ البَقَرَةِ، الآية ١**
 >
-> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/6.mp3) · [اقرأها في المصحف](https://quran.com/1/6)
+> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/8.mp3) · [اقرأها في المصحف](https://quran.com/2/1)
 
-Guide us to the straight path -
+Alif, Lam, Meem.
 
-<sub>Saheeh International · Al-Faatiha 1:6 · updated 2026-12-14</sub>
+<sub>Saheeh International · Al-Baqara 2:1 · updated 2026-12-16</sub>
 <!-- AYAH:END -->
 
 ## 🗂️ Highlight Projects
