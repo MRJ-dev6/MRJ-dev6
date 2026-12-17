@@ -73,15 +73,15 @@ void main() => const FlutterDeveloper().sayHi();
 ## 🌙 آية اليوم · Ayah of the day
 
 <!-- AYAH:START -->
-> ﴿بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ الٓمٓ﴾
+> ﴿ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًۭى لِّلْمُتَّقِينَ﴾
 >
-> **سُورَةُ البَقَرَةِ، الآية ١**
+> **سُورَةُ البَقَرَةِ، الآية ٢**
 >
-> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/8.mp3) · [اقرأها في المصحف](https://quran.com/2/1)
+> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/9.mp3) · [اقرأها في المصحف](https://quran.com/2/2)
 
-Alif, Lam, Meem.
+This is the Book about which there is no doubt, a guidance for those conscious of Allah -
 
-<sub>Saheeh International · Al-Baqara 2:1 · updated 2026-12-16</sub>
+<sub>Saheeh International · Al-Baqara 2:2 · updated 2026-12-17</sub>
 <!-- AYAH:END -->
 
 ## 🗂️ Highlight Projects
