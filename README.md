@@ -73,15 +73,15 @@ void main() => const FlutterDeveloper().sayHi();
 ## 🌙 آية اليوم · Ayah of the day
 
 <!-- AYAH:START -->
-> ﴿ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًۭى لِّلْمُتَّقِينَ﴾
+> ﴿ٱلَّذِينَ يُؤْمِنُونَ بِٱلْغَيْبِ وَيُقِيمُونَ ٱلصَّلَوٰةَ وَمِمَّا رَزَقْنَٰهُمْ يُنفِقُونَ﴾
 >
-> **سُورَةُ البَقَرَةِ، الآية ٢**
+> **سُورَةُ البَقَرَةِ، الآية ٣**
 >
-> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/9.mp3) · [اقرأها في المصحف](https://quran.com/2/2)
+> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/10.mp3) · [اقرأها في المصحف](https://quran.com/2/3)
 
-This is the Book about which there is no doubt, a guidance for those conscious of Allah -
+Who believe in the unseen, establish prayer, and spend out of what We have provided for them,
 
-<sub>Saheeh International · Al-Baqara 2:2 · updated 2026-12-17</sub>
+<sub>Saheeh International · Al-Baqara 2:3 · updated 2026-12-18</sub>
 <!-- AYAH:END -->
 
 ## 🗂️ Highlight Projects
