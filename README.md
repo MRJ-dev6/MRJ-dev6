@@ -73,15 +73,15 @@ void main() => const FlutterDeveloper().sayHi();
 ## 🌙 آية اليوم · Ayah of the day
 
 <!-- AYAH:START -->
-> ﴿ٱلَّذِينَ يُؤْمِنُونَ بِٱلْغَيْبِ وَيُقِيمُونَ ٱلصَّلَوٰةَ وَمِمَّا رَزَقْنَٰهُمْ يُنفِقُونَ﴾
+> ﴿وَٱلَّذِينَ يُؤْمِنُونَ بِمَآ أُنزِلَ إِلَيْكَ وَمَآ أُنزِلَ مِن قَبْلِكَ وَبِٱلْءَاخِرَةِ هُمْ يُوقِنُونَ﴾
 >
-> **سُورَةُ البَقَرَةِ، الآية ٣**
+> **سُورَةُ البَقَرَةِ، الآية ٤**
 >
-> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/10.mp3) · [اقرأها في المصحف](https://quran.com/2/3)
+> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/11.mp3) · [اقرأها في المصحف](https://quran.com/2/4)
 
-Who believe in the unseen, establish prayer, and spend out of what We have provided for them,
+And who believe in what has been revealed to you, [O Muhammad], and what was revealed before you, and of the Hereafter they are certain [in faith].
 
-<sub>Saheeh International · Al-Baqara 2:3 · updated 2026-12-18</sub>
+<sub>Saheeh International · Al-Baqara 2:4 · updated 2026-12-19</sub>
 <!-- AYAH:END -->
 
 ## 🗂️ Highlight Projects
