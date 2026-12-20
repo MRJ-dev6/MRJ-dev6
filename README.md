@@ -73,15 +73,15 @@ void main() => const FlutterDeveloper().sayHi();
 ## 🌙 آية اليوم · Ayah of the day
 
 <!-- AYAH:START -->
-> ﴿وَٱلَّذِينَ يُؤْمِنُونَ بِمَآ أُنزِلَ إِلَيْكَ وَمَآ أُنزِلَ مِن قَبْلِكَ وَبِٱلْءَاخِرَةِ هُمْ يُوقِنُونَ﴾
+> ﴿أُو۟لَٰٓئِكَ عَلَىٰ هُدًۭى مِّن رَّبِّهِمْ ۖ وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ﴾
 >
-> **سُورَةُ البَقَرَةِ، الآية ٤**
+> **سُورَةُ البَقَرَةِ، الآية ٥**
 >
-> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/11.mp3) · [اقرأها في المصحف](https://quran.com/2/4)
+> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/12.mp3) · [اقرأها في المصحف](https://quran.com/2/5)
 
-And who believe in what has been revealed to you, [O Muhammad], and what was revealed before you, and of the Hereafter they are certain [in faith].
+Those are upon [right] guidance from their Lord, and it is those who are the successful.
 
-<sub>Saheeh International · Al-Baqara 2:4 · updated 2026-12-19</sub>
+<sub>Saheeh International · Al-Baqara 2:5 · updated 2026-12-20</sub>
 <!-- AYAH:END -->
 
 ## 🗂️ Highlight Projects
