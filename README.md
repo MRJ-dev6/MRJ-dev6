@@ -73,15 +73,15 @@ void main() => const FlutterDeveloper().sayHi();
 ## 🌙 آية اليوم · Ayah of the day
 
 <!-- AYAH:START -->
-> ﴿أُو۟لَٰٓئِكَ عَلَىٰ هُدًۭى مِّن رَّبِّهِمْ ۖ وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ﴾
+> ﴿إِنَّ ٱلَّذِينَ كَفَرُوا۟ سَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ أَمْ لَمْ تُنذِرْهُمْ لَا يُؤْمِنُونَ﴾
 >
-> **سُورَةُ البَقَرَةِ، الآية ٥**
+> **سُورَةُ البَقَرَةِ، الآية ٦**
 >
-> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/12.mp3) · [اقرأها في المصحف](https://quran.com/2/5)
+> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/13.mp3) · [اقرأها في المصحف](https://quran.com/2/6)
 
-Those are upon [right] guidance from their Lord, and it is those who are the successful.
+Indeed, those who disbelieve - it is all the same for them whether you warn them or do not warn them - they will not believe.
 
-<sub>Saheeh International · Al-Baqara 2:5 · updated 2026-12-20</sub>
+<sub>Saheeh International · Al-Baqara 2:6 · updated 2026-12-21</sub>
 <!-- AYAH:END -->
 
 ## 🗂️ Highlight Projects
