@@ -73,15 +73,15 @@ void main() => const FlutterDeveloper().sayHi();
 ## 🌙 آية اليوم · Ayah of the day
 
 <!-- AYAH:START -->
-> ﴿إِنَّ ٱلَّذِينَ كَفَرُوا۟ سَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ أَمْ لَمْ تُنذِرْهُمْ لَا يُؤْمِنُونَ﴾
+> ﴿خَتَمَ ٱللَّهُ عَلَىٰ قُلُوبِهِمْ وَعَلَىٰ سَمْعِهِمْ ۖ وَعَلَىٰٓ أَبْصَٰرِهِمْ غِشَٰوَةٌۭ ۖ وَلَهُمْ عَذَابٌ عَظِيمٌۭ﴾
 >
-> **سُورَةُ البَقَرَةِ، الآية ٦**
+> **سُورَةُ البَقَرَةِ، الآية ٧**
 >
-> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/13.mp3) · [اقرأها في المصحف](https://quran.com/2/6)
+> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/14.mp3) · [اقرأها في المصحف](https://quran.com/2/7)
 
-Indeed, those who disbelieve - it is all the same for them whether you warn them or do not warn them - they will not believe.
+Allah has set a seal upon their hearts and upon their hearing, and over their vision is a veil. And for them is a great punishment.
 
-<sub>Saheeh International · Al-Baqara 2:6 · updated 2026-12-21</sub>
+<sub>Saheeh International · Al-Baqara 2:7 · updated 2026-12-22</sub>
 <!-- AYAH:END -->
 
 ## 🗂️ Highlight Projects
