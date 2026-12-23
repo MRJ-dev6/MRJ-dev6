@@ -73,15 +73,15 @@ void main() => const FlutterDeveloper().sayHi();
 ## 🌙 آية اليوم · Ayah of the day
 
 <!-- AYAH:START -->
-> ﴿خَتَمَ ٱللَّهُ عَلَىٰ قُلُوبِهِمْ وَعَلَىٰ سَمْعِهِمْ ۖ وَعَلَىٰٓ أَبْصَٰرِهِمْ غِشَٰوَةٌۭ ۖ وَلَهُمْ عَذَابٌ عَظِيمٌۭ﴾
+> ﴿وَمِنَ ٱلنَّاسِ مَن يَقُولُ ءَامَنَّا بِٱللَّهِ وَبِٱلْيَوْمِ ٱلْءَاخِرِ وَمَا هُم بِمُؤْمِنِينَ﴾
 >
-> **سُورَةُ البَقَرَةِ، الآية ٧**
+> **سُورَةُ البَقَرَةِ، الآية ٨**
 >
-> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/14.mp3) · [اقرأها في المصحف](https://quran.com/2/7)
+> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/15.mp3) · [اقرأها في المصحف](https://quran.com/2/8)
 
-Allah has set a seal upon their hearts and upon their hearing, and over their vision is a veil. And for them is a great punishment.
+And of the people are some who say, "We believe in Allah and the Last Day," but they are not believers.
 
-<sub>Saheeh International · Al-Baqara 2:7 · updated 2026-12-22</sub>
+<sub>Saheeh International · Al-Baqara 2:8 · updated 2026-12-23</sub>
 <!-- AYAH:END -->
 
 ## 🗂️ Highlight Projects
