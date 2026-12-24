@@ -73,15 +73,15 @@ void main() => const FlutterDeveloper().sayHi();
 ## 🌙 آية اليوم · Ayah of the day
 
 <!-- AYAH:START -->
-> ﴿وَمِنَ ٱلنَّاسِ مَن يَقُولُ ءَامَنَّا بِٱللَّهِ وَبِٱلْيَوْمِ ٱلْءَاخِرِ وَمَا هُم بِمُؤْمِنِينَ﴾
+> ﴿يُخَٰدِعُونَ ٱللَّهَ وَٱلَّذِينَ ءَامَنُوا۟ وَمَا يَخْدَعُونَ إِلَّآ أَنفُسَهُمْ وَمَا يَشْعُرُونَ﴾
 >
-> **سُورَةُ البَقَرَةِ، الآية ٨**
+> **سُورَةُ البَقَرَةِ، الآية ٩**
 >
-> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/15.mp3) · [اقرأها في المصحف](https://quran.com/2/8)
+> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/16.mp3) · [اقرأها في المصحف](https://quran.com/2/9)
 
-And of the people are some who say, "We believe in Allah and the Last Day," but they are not believers.
+They [think to] deceive Allah and those who believe, but they deceive not except themselves and perceive [it] not.
 
-<sub>Saheeh International · Al-Baqara 2:8 · updated 2026-12-23</sub>
+<sub>Saheeh International · Al-Baqara 2:9 · updated 2026-12-24</sub>
 <!-- AYAH:END -->
 
 ## 🗂️ Highlight Projects
