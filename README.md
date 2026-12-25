@@ -73,15 +73,15 @@ void main() => const FlutterDeveloper().sayHi();
 ## 🌙 آية اليوم · Ayah of the day
 
 <!-- AYAH:START -->
-> ﴿يُخَٰدِعُونَ ٱللَّهَ وَٱلَّذِينَ ءَامَنُوا۟ وَمَا يَخْدَعُونَ إِلَّآ أَنفُسَهُمْ وَمَا يَشْعُرُونَ﴾
+> ﴿فِى قُلُوبِهِم مَّرَضٌۭ فَزَادَهُمُ ٱللَّهُ مَرَضًۭا ۖ وَلَهُمْ عَذَابٌ أَلِيمٌۢ بِمَا كَانُوا۟ يَكْذِبُونَ﴾
 >
-> **سُورَةُ البَقَرَةِ، الآية ٩**
+> **سُورَةُ البَقَرَةِ، الآية ١٠**
 >
-> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/16.mp3) · [اقرأها في المصحف](https://quran.com/2/9)
+> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/17.mp3) · [اقرأها في المصحف](https://quran.com/2/10)
 
-They [think to] deceive Allah and those who believe, but they deceive not except themselves and perceive [it] not.
+In their hearts is disease, so Allah has increased their disease; and for them is a painful punishment because they [habitually] used to lie.
 
-<sub>Saheeh International · Al-Baqara 2:9 · updated 2026-12-24</sub>
+<sub>Saheeh International · Al-Baqara 2:10 · updated 2026-12-25</sub>
 <!-- AYAH:END -->
 
 ## 🗂️ Highlight Projects
