@@ -73,15 +73,15 @@ void main() => const FlutterDeveloper().sayHi();
 ## 🌙 آية اليوم · Ayah of the day
 
 <!-- AYAH:START -->
-> ﴿فِى قُلُوبِهِم مَّرَضٌۭ فَزَادَهُمُ ٱللَّهُ مَرَضًۭا ۖ وَلَهُمْ عَذَابٌ أَلِيمٌۢ بِمَا كَانُوا۟ يَكْذِبُونَ﴾
+> ﴿وَإِذَا قِيلَ لَهُمْ لَا تُفْسِدُوا۟ فِى ٱلْأَرْضِ قَالُوٓا۟ إِنَّمَا نَحْنُ مُصْلِحُونَ﴾
 >
-> **سُورَةُ البَقَرَةِ، الآية ١٠**
+> **سُورَةُ البَقَرَةِ، الآية ١١**
 >
-> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/17.mp3) · [اقرأها في المصحف](https://quran.com/2/10)
+> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/18.mp3) · [اقرأها في المصحف](https://quran.com/2/11)
 
-In their hearts is disease, so Allah has increased their disease; and for them is a painful punishment because they [habitually] used to lie.
+And when it is said to them, "Do not cause corruption on the earth," they say, "We are but reformers."
 
-<sub>Saheeh International · Al-Baqara 2:10 · updated 2026-12-25</sub>
+<sub>Saheeh International · Al-Baqara 2:11 · updated 2026-12-26</sub>
 <!-- AYAH:END -->
 
 ## 🗂️ Highlight Projects
