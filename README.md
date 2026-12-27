@@ -73,15 +73,15 @@ void main() => const FlutterDeveloper().sayHi();
 ## 🌙 آية اليوم · Ayah of the day
 
 <!-- AYAH:START -->
-> ﴿وَإِذَا قِيلَ لَهُمْ لَا تُفْسِدُوا۟ فِى ٱلْأَرْضِ قَالُوٓا۟ إِنَّمَا نَحْنُ مُصْلِحُونَ﴾
+> ﴿أَلَآ إِنَّهُمْ هُمُ ٱلْمُفْسِدُونَ وَلَٰكِن لَّا يَشْعُرُونَ﴾
 >
-> **سُورَةُ البَقَرَةِ، الآية ١١**
+> **سُورَةُ البَقَرَةِ، الآية ١٢**
 >
-> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/18.mp3) · [اقرأها في المصحف](https://quran.com/2/11)
+> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/19.mp3) · [اقرأها في المصحف](https://quran.com/2/12)
 
-And when it is said to them, "Do not cause corruption on the earth," they say, "We are but reformers."
+Unquestionably, it is they who are the corrupters, but they perceive [it] not.
 
-<sub>Saheeh International · Al-Baqara 2:11 · updated 2026-12-26</sub>
+<sub>Saheeh International · Al-Baqara 2:12 · updated 2026-12-27</sub>
 <!-- AYAH:END -->
 
 ## 🗂️ Highlight Projects
