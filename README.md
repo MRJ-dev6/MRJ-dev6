@@ -73,15 +73,15 @@ void main() => const FlutterDeveloper().sayHi();
 ## 🌙 آية اليوم · Ayah of the day
 
 <!-- AYAH:START -->
-> ﴿أَلَآ إِنَّهُمْ هُمُ ٱلْمُفْسِدُونَ وَلَٰكِن لَّا يَشْعُرُونَ﴾
+> ﴿وَإِذَا قِيلَ لَهُمْ ءَامِنُوا۟ كَمَآ ءَامَنَ ٱلنَّاسُ قَالُوٓا۟ أَنُؤْمِنُ كَمَآ ءَامَنَ ٱلسُّفَهَآءُ ۗ أَلَآ إِنَّهُمْ هُمُ ٱلسُّفَهَآءُ وَلَٰكِن لَّا يَعْلَمُونَ﴾
 >
-> **سُورَةُ البَقَرَةِ، الآية ١٢**
+> **سُورَةُ البَقَرَةِ، الآية ١٣**
 >
-> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/19.mp3) · [اقرأها في المصحف](https://quran.com/2/12)
+> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/20.mp3) · [اقرأها في المصحف](https://quran.com/2/13)
 
-Unquestionably, it is they who are the corrupters, but they perceive [it] not.
+And when it is said to them, "Believe as the people have believed," they say, "Should we believe as the foolish have believed?" Unquestionably, it is they who are the foolish, but they know [it] not.
 
-<sub>Saheeh International · Al-Baqara 2:12 · updated 2026-12-27</sub>
+<sub>Saheeh International · Al-Baqara 2:13 · updated 2026-12-28</sub>
 <!-- AYAH:END -->
 
 ## 🗂️ Highlight Projects
