@@ -73,15 +73,15 @@ void main() => const FlutterDeveloper().sayHi();
 ## 🌙 آية اليوم · Ayah of the day
 
 <!-- AYAH:START -->
-> ﴿وَإِذَا لَقُوا۟ ٱلَّذِينَ ءَامَنُوا۟ قَالُوٓا۟ ءَامَنَّا وَإِذَا خَلَوْا۟ إِلَىٰ شَيَٰطِينِهِمْ قَالُوٓا۟ إِنَّا مَعَكُمْ إِنَّمَا نَحْنُ مُسْتَهْزِءُونَ﴾
+> ﴿ٱللَّهُ يَسْتَهْزِئُ بِهِمْ وَيَمُدُّهُمْ فِى طُغْيَٰنِهِمْ يَعْمَهُونَ﴾
 >
-> **سُورَةُ البَقَرَةِ، الآية ١٤**
+> **سُورَةُ البَقَرَةِ، الآية ١٥**
 >
-> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/21.mp3) · [اقرأها في المصحف](https://quran.com/2/14)
+> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/22.mp3) · [اقرأها في المصحف](https://quran.com/2/15)
 
-And when they meet those who believe, they say, "We believe"; but when they are alone with their evil ones, they say, "Indeed, we are with you; we were only mockers."
+[But] Allah mocks them and prolongs them in their transgression [while] they wander blindly.
 
-<sub>Saheeh International · Al-Baqara 2:14 · updated 2026-12-29</sub>
+<sub>Saheeh International · Al-Baqara 2:15 · updated 2026-12-30</sub>
 <!-- AYAH:END -->
 
 ## 🗂️ Highlight Projects
