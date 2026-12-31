@@ -73,15 +73,15 @@ void main() => const FlutterDeveloper().sayHi();
 ## 🌙 آية اليوم · Ayah of the day
 
 <!-- AYAH:START -->
-> ﴿ٱللَّهُ يَسْتَهْزِئُ بِهِمْ وَيَمُدُّهُمْ فِى طُغْيَٰنِهِمْ يَعْمَهُونَ﴾
+> ﴿أُو۟لَٰٓئِكَ ٱلَّذِينَ ٱشْتَرَوُا۟ ٱلضَّلَٰلَةَ بِٱلْهُدَىٰ فَمَا رَبِحَت تِّجَٰرَتُهُمْ وَمَا كَانُوا۟ مُهْتَدِينَ﴾
 >
-> **سُورَةُ البَقَرَةِ، الآية ١٥**
+> **سُورَةُ البَقَرَةِ، الآية ١٦**
 >
-> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/22.mp3) · [اقرأها في المصحف](https://quran.com/2/15)
+> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/23.mp3) · [اقرأها في المصحف](https://quran.com/2/16)
 
-[But] Allah mocks them and prolongs them in their transgression [while] they wander blindly.
+Those are the ones who have purchased error [in exchange] for guidance, so their transaction has brought no profit, nor were they guided.
 
-<sub>Saheeh International · Al-Baqara 2:15 · updated 2026-12-30</sub>
+<sub>Saheeh International · Al-Baqara 2:16 · updated 2026-12-31</sub>
 <!-- AYAH:END -->
 
 ## 🗂️ Highlight Projects
