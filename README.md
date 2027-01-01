@@ -73,15 +73,15 @@ void main() => const FlutterDeveloper().sayHi();
 ## 🌙 آية اليوم · Ayah of the day
 
 <!-- AYAH:START -->
-> ﴿أُو۟لَٰٓئِكَ ٱلَّذِينَ ٱشْتَرَوُا۟ ٱلضَّلَٰلَةَ بِٱلْهُدَىٰ فَمَا رَبِحَت تِّجَٰرَتُهُمْ وَمَا كَانُوا۟ مُهْتَدِينَ﴾
+> ﴿مَثَلُهُمْ كَمَثَلِ ٱلَّذِى ٱسْتَوْقَدَ نَارًۭا فَلَمَّآ أَضَآءَتْ مَا حَوْلَهُۥ ذَهَبَ ٱللَّهُ بِنُورِهِمْ وَتَرَكَهُمْ فِى ظُلُمَٰتٍۢ لَّا يُبْصِرُونَ﴾
 >
-> **سُورَةُ البَقَرَةِ، الآية ١٦**
+> **سُورَةُ البَقَرَةِ، الآية ١٧**
 >
-> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/23.mp3) · [اقرأها في المصحف](https://quran.com/2/16)
+> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/24.mp3) · [اقرأها في المصحف](https://quran.com/2/17)
 
-Those are the ones who have purchased error [in exchange] for guidance, so their transaction has brought no profit, nor were they guided.
+Their example is that of one who kindled a fire, but when it illuminated what was around him, Allah took away their light and left them in darkness [so] they could not see.
 
-<sub>Saheeh International · Al-Baqara 2:16 · updated 2026-12-31</sub>
+<sub>Saheeh International · Al-Baqara 2:17 · updated 2027-01-01</sub>
 <!-- AYAH:END -->
 
 ## 🗂️ Highlight Projects
