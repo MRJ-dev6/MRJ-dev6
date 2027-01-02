@@ -73,15 +73,15 @@ void main() => const FlutterDeveloper().sayHi();
 ## 🌙 آية اليوم · Ayah of the day
 
 <!-- AYAH:START -->
-> ﴿مَثَلُهُمْ كَمَثَلِ ٱلَّذِى ٱسْتَوْقَدَ نَارًۭا فَلَمَّآ أَضَآءَتْ مَا حَوْلَهُۥ ذَهَبَ ٱللَّهُ بِنُورِهِمْ وَتَرَكَهُمْ فِى ظُلُمَٰتٍۢ لَّا يُبْصِرُونَ﴾
+> ﴿صُمٌّۢ بُكْمٌ عُمْىٌۭ فَهُمْ لَا يَرْجِعُونَ﴾
 >
-> **سُورَةُ البَقَرَةِ، الآية ١٧**
+> **سُورَةُ البَقَرَةِ، الآية ١٨**
 >
-> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/24.mp3) · [اقرأها في المصحف](https://quran.com/2/17)
+> [مشاري راشد العفاسي 🎧](https://cdn.islamic.network/quran/audio/128/ar.alafasy/25.mp3) · [اقرأها في المصحف](https://quran.com/2/18)
 
-Their example is that of one who kindled a fire, but when it illuminated what was around him, Allah took away their light and left them in darkness [so] they could not see.
+Deaf, dumb and blind - so they will not return [to the right path].
 
-<sub>Saheeh International · Al-Baqara 2:17 · updated 2027-01-01</sub>
+<sub>Saheeh International · Al-Baqara 2:18 · updated 2027-01-02</sub>
 <!-- AYAH:END -->
 
 ## 🗂️ Highlight Projects
